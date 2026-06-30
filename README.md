@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Ankit Kumar 👋
 
-<!--
-**Ankit9362/Ankit9362** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning | AI/ML | Data Science Enthusiast
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- SQL
+- Machine Learning
+- Data Science
+- Scikit-Learn
+- Pandas
+- NumPy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### Credit Card Fraud Detection
+https://github.com/Ankit9362/credit-card-fraud-detection
+
+### Customer Churn Prediction
+https://github.com/Ankit9362/customer-churn-prediction
+
+## Currently Learning
+- Deep Learning
+- Computer Vision
+- MLOps
+
+## Connect With Me
+LinkedIn: linkedin.com/in/ankit-kumar-70bb50374
